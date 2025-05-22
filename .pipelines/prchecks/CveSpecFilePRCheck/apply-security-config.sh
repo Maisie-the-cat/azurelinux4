@@ -74,8 +74,8 @@ export OPENAI_MODEL_NAME
 
 # CBL-Mariner repo on github
 #---------------------------
-KV_NAME=$(jq -r '.cblMarinerRepo.keyvaultName' "$CONFIG_FILE")
-PRPAT_NAME=$(jq -r '.cblMarinerRepo.secretNames.prPatName' "$CONFIG_FILE")
+KV_NAME=$(jq -r '.aiCvePatching.cblMarinerRepo.keyvaultName' "$CONFIG_FILE")
+PRPAT_NAME=$(jq -r '.aiCvePatching.cblMarinerRepo.secretNames.prPatName' "$CONFIG_FILE")
 
 echo "Get CBL-Mariner github config"
 echo "  - KV_NAME:        $KV_NAME"
